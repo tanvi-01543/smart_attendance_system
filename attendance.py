@@ -1,4 +1,4 @@
-import mysql.connector
+import mysql.connecto
 
 from datetime import datetime
 
